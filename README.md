@@ -8,6 +8,8 @@ Building practical web applications, automations and developer tools.
 
 **PHP · JavaScript · Python · SQL · AI-assisted development**
 
+**Portfolio:** [fabiodfna.github.io](https://fabiodfna.github.io/)
+
 </div>
 
 I build web applications and automations with PHP, JavaScript, Python and SQL. I am also studying cyber security, with a hands-on focus on Linux, networking and web application security.
